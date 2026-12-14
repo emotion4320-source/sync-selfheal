@@ -1,0 +1,9 @@
+[Unit]
+Description=sync-selfheal one-shot rsync sync
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/sync-selfheal.sh
+TimeoutStartSec=900
